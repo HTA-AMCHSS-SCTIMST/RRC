@@ -38,6 +38,15 @@
       margin-bottom: 20px;
       line-height: 1.4;
     }
+    .gallery-chronological {
+      counter-reset: gallery-num 3;
+    }
+    .gallery-chronological .gallery-block h2 {
+      counter-increment: gallery-num;
+    }
+    .gallery-chronological .gallery-block h2::before {
+      content: counter(gallery-num) ": ";
+    }
     .photo-grid-2 {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -98,7 +107,7 @@
 
   <main id="main" class="section">
     <div class="wrap">
-      <!-- 1: HTA Unit Inauguration -->
+      <!-- 1: HTA Unit Inauguration (Locked) -->
       <section class="gallery-block">
         <h2>1: Shri. Dr. Harsh Vardhan, Minister of Health and Family Welfare, inaugurating the HTA unit at SCTIMST in presence of Shri. Kadakampally Surendran, Minister for Co-Operation, Tourism, and Devaswom</h2>
         <div class="photo-center-single">
@@ -110,7 +119,7 @@
         </div>
       </section>
 
-      <!-- 2: ARISE 2025 -->
+      <!-- 2: ARISE 2025 (Locked) -->
       <section class="gallery-block">
         <h2 id="2-arise-gold-medal-winner-2025">2: ARISE Gold Medal Winner 2025</h2>
         <div class="photo-center-single">
@@ -122,38 +131,23 @@
         </div>
       </section>
 
-      <!-- 3: ISHTA 2025 -->
+      <!-- 3: Prof. Biju Soman explaining projects under HTA to Prof. Ajay Kumar Sood (Locked) -->
       <section class="gallery-block">
-        <h2>3: International Symposium on Health Technology Assessment (ISHTA) 2025</h2>
+        <h2 id="3-prof-biju-soman-prof-ajay-k-sood">3: Prof. Biju Soman explaining projects under HTA to Principal Scientific Adviser to the Government of India, Prof. Ajay Kumar Sood</h2>
         <div class="photo-center-single">
-          <div class="photo-card" id="photo-ishta-2025" style="max-width: 480px; width: 100%;">
-            <a href="assets/gallery/ishta2025_rrcteam_keraladelegation.jpg" target="_blank" rel="noopener">
-              <img src="assets/gallery/ishta2025_rrcteam_keraladelegation.jpg" alt="ISHTA 2025 RRC Team and Kerala Delegation">
+          <div class="photo-card" id="prof-ajay-sood" style="max-width: 360px; width: 100%;">
+            <a href="assets/gallery/IMG_20261212_134456944_HDR.jpg" target="_blank" rel="noopener">
+              <img src="assets/gallery/IMG_20261212_134456944_HDR.jpg" alt="RRC-HTA Prof. Biju Soman explaining projects under HTA to Principal Scientific Adviser to the Government of India, Prof. Ajay Kumar Sood">
             </a>
           </div>
         </div>
       </section>
 
-      <!-- 4: ISHTA 2023 -->
+      <!-- Chronological Gallery Sections (auto-numbered starting at 4:) -->
+      <div class="gallery-chronological">
+      <!-- State Consultative Meeting (10th November 2026) -->
       <section class="gallery-block">
-        <h2>4: International Symposium on Health Technology Assessment (ISHTA) 2023: Vice President Jagdeep Dhankhar and Health Minister Mansukh Mandaviya visiting Nayanamrutham pavilion, RRC-HTA, SCTIMST</h2>
-        <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
-          <div class="photo-card" id="photo-ishta-vp" style="flex: 1 1 300px; max-width: 400px;">
-            <a href="assets/gallery/ISHTA_VicePresident.jpg" target="_blank" rel="noopener">
-              <img src="assets/gallery/ISHTA_VicePresident.jpg" alt="Vice President visiting Nayanamrutham pavilion at ISHTA 2023">
-            </a>
-          </div>
-          <div class="photo-card" id="photo-ishta-pavilion" style="flex: 1 1 300px; max-width: 400px;">
-            <a href="assets/gallery/Picture5.jpg" target="_blank" rel="noopener">
-              <img src="assets/gallery/Picture5.jpg" alt="Nayanamrutham pavilion display at ISHTA 2023">
-            </a>
-          </div>
-        </div>
-      </section>
-
-       <!-- 5: State Consultative Meeting 2026 -->
-      <section class="gallery-block">
-        <h2>5: State Consultative Meeting for Health Technology Assessment in Kerala (10th November 2026) at Hotel Dimora, Trivandrum </h2>
+        <h2>State Consultative Meeting for Health Technology Assessment in Kerala (10th November 2026) at Hotel Dimora, Trivandrum</h2>
         <div class="photo-grid-2">
           <div class="photo-card" id="photo-regional-consultative-nov2026-inaguration">
             <a href="assets/gallery/inauguranov10.png" target="_blank" rel="noopener">
@@ -168,43 +162,9 @@
         </div>
       </section>
 
-      <!-- 6: State Consultative Meeting 2026 -->
+      <!-- Regional Training Workshops (Feb–Mar 2026) -->
       <section class="gallery-block">
-        <h2>6: State Consultative Meeting for Health Technology Assessment in Kerala (31st January 2026)</h2>
-        <div class="photo-grid-2">
-          <div class="photo-card" id="photo-consultative-2026-felicitation">
-            <a href="assets/gallery/Vinay%20Goel%20IAS%20felicitating%20state%20consultative.jpg" target="_blank" rel="noopener">
-              <img src="assets/gallery/Vinay%20Goel%20IAS%20felicitating%20state%20consultative.jpg" alt="Dr. Vinay Goel IAS felicitating state consultative meeting">
-            </a>
-          </div>
-          <div class="photo-card" id="photo-consultative-2026-participants">
-            <a href="assets/gallery/onsultative%20meeting.%20.jpg" target="_blank" rel="noopener">
-              <img src="assets/gallery/onsultative%20meeting.%20.jpg" alt="Participants of consultative meeting">
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <!-- 7: State Consultative Meeting 2025 -->
-      <section class="gallery-block">
-        <h2>7: State Consultative Meeting for Health Technology Assessment in Kerala (25th September 2025)</h2>
-        <div class="photo-grid-2">
-          <div class="photo-card" id="photo-consultative-2025-felicitation">
-            <a href="assets/gallery/consultative workshop.jpg" target="_blank" rel="noopener">
-              <img src="assets/gallery/consultative workshop.jpg" alt="State consultative workshop">
-            </a>
-          </div>
-          <div class="photo-card" id="photo-consultative-2025-participants">
-            <a href="assets/gallery/consultative.jpeg" target="_blank" rel="noopener">
-              <img src="assets/gallery/consultative.jpeg" alt="Participants of consultative meeting">
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <!-- 8: Regional Training Workshops -->
-      <section class="gallery-block">
-        <h2>8: Regional Training Workshops &amp; Capacity Building</h2>
+        <h2>Regional Training Workshops &amp; Capacity Building</h2>
         <div class="photo-grid-3">
           <div class="photo-card" id="photo-workshop-bhopal">
             <a href="assets/gallery/participants-r-workshop-bhopal.jpg" target="_blank" rel="noopener">
@@ -224,38 +184,113 @@
         </div>
       </section>
 
-      <!-- 9: Conclaves, Talks & Awards -->
+      <!-- State Consultative Meeting (31st January 2026) -->
       <section class="gallery-block">
-        <h2>9: Conclaves, Talks &amp; Awards</h2>
-        <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
-          <div class="photo-card" id="photo-adopt-2025" style="flex: 1 1 300px; max-width: 400px;">
-            <a href="assets/gallery/National Sensitization Meeting on HTA.jpg" target="_blank" rel="noopener">
-              <img src="assets/gallery/National Sensitization Meeting on HTA.jpg" alt="RRC Team Members with State Representatives at ADOPT 2025">
+        <h2>State Consultative Meeting for Health Technology Assessment in Kerala (31st January 2026)</h2>
+        <div class="photo-grid-2">
+          <div class="photo-card" id="photo-consultative-2026-felicitation">
+            <a href="assets/gallery/Vinay%20Goel%20IAS%20felicitating%20state%20consultative.jpg" target="_blank" rel="noopener">
+              <img src="assets/gallery/Vinay%20Goel%20IAS%20felicitating%20state%20consultative.jpg" alt="Dr. Vinay Goel IAS felicitating state consultative meeting">
             </a>
           </div>
+          <div class="photo-card" id="photo-consultative-2026-participants">
+            <a href="assets/gallery/onsultative%20meeting.%20.jpg" target="_blank" rel="noopener">
+              <img src="assets/gallery/onsultative%20meeting.%20.jpg" alt="Participants of consultative meeting">
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Conclaves, Talks & Awards (Jan 2026 / Aug 2025) -->
+      <section class="gallery-block">
+        <h2>Conclaves, Talks &amp; Awards</h2>
+        <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
           <div class="photo-card" id="photo-guwahati-talk" style="flex: 1 1 300px; max-width: 400px;">
             <a href="assets/gallery/lk Bioeconomy2.jpg" target="_blank" rel="noopener">
               <img src="assets/gallery/lk Bioeconomy2.jpg" alt="Prof. Biju Soman delivering talk on Bioeconomy and HTA 2026">
             </a>
           </div>
-        </div>
-      </section>
-
-      <!-- 10: Critical Appraisal & Systematic Review Workshop -->
-      <section class="gallery-block">
-        <h2>10: Workshop on Critical Appraisal of Literature, Systematic Review and Meta-Analysis</h2>
-        <div class="photo-center-single">
-          <div class="photo-card" id="photo-workshop-critical-appraisal" style="max-width: 420px; width: 100%;">
-            <a href="assets/gallery/unnamed-2.png" target="_blank" rel="noopener">
-              <img src="assets/gallery/unnamed-2.png" alt="Session at Critical Appraisal and Systematic Review Workshop">
+          <div class="photo-card" id="photo-adopt-2025" style="flex: 1 1 300px; max-width: 400px;">
+            <a href="assets/gallery/National Sensitization Meeting on HTA.jpg" target="_blank" rel="noopener">
+              <img src="assets/gallery/National Sensitization Meeting on HTA.jpg" alt="RRC Team Members with State Representatives at ADOPT 2025">
             </a>
           </div>
         </div>
       </section>
 
-      <!-- 11: Value and Use of HTA Workshop -->
+      <!-- State Consultative Meeting (25th September 2025) -->
       <section class="gallery-block">
-        <h2>11: Workshop on Value and Use of HTA In Health Policy-Making for Kerala</h2>
+        <h2>State Consultative Meeting for Health Technology Assessment in Kerala (25th September 2025)</h2>
+        <div class="photo-grid-2">
+          <div class="photo-card" id="photo-consultative-2025-felicitation">
+            <a href="assets/gallery/consultative workshop.jpg" target="_blank" rel="noopener">
+              <img src="assets/gallery/consultative workshop.jpg" alt="State consultative workshop">
+            </a>
+          </div>
+          <div class="photo-card" id="photo-consultative-2025-participants">
+            <a href="assets/gallery/consultative.jpeg" target="_blank" rel="noopener">
+              <img src="assets/gallery/consultative.jpeg" alt="Participants of consultative meeting">
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ISHTA 2025 -->
+      <section class="gallery-block">
+        <h2>International Symposium on Health Technology Assessment (ISHTA) 2025</h2>
+        <div class="photo-center-single">
+          <div class="photo-card" id="photo-ishta-2025" style="max-width: 480px; width: 100%;">
+            <a href="assets/gallery/ishta2025_rrcteam_keraladelegation.jpg" target="_blank" rel="noopener">
+              <img src="assets/gallery/ishta2025_rrcteam_keraladelegation.jpg" alt="ISHTA 2025 RRC Team and Kerala Delegation">
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ISHTA 2023 -->
+      <section class="gallery-block">
+        <h2>International Symposium on Health Technology Assessment (ISHTA) 2023: Vice President Jagdeep Dhankhar and Health Minister Mansukh Mandaviya visiting Nayanamrutham pavilion, RRC-HTA, SCTIMST</h2>
+        <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
+          <div class="photo-card" id="photo-ishta-vp" style="flex: 1 1 300px; max-width: 400px;">
+            <a href="assets/gallery/ISHTA_VicePresident.jpg" target="_blank" rel="noopener">
+              <img src="assets/gallery/ISHTA_VicePresident.jpg" alt="Vice President visiting Nayanamrutham pavilion at ISHTA 2023">
+            </a>
+          </div>
+          <div class="photo-card" id="photo-ishta-pavilion" style="flex: 1 1 300px; max-width: 400px;">
+            <a href="assets/gallery/Picture5.jpg" target="_blank" rel="noopener">
+              <img src="assets/gallery/Picture5.jpg" alt="Nayanamrutham pavilion display at ISHTA 2023">
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Workshop on HTA for Health Professionals (24-25 March 2022) -->
+      <section class="gallery-block">
+        <h2>Workshop on &quot;Health Technology Assessment for Health Professionals&quot; on 24,25 March 2022 at AMCHSS Seminar Hall, SCTIMST</h2>
+        <div class="photo-center-single">
+          <div class="photo-card" id="photo-workshop-health-professionals-2022" style="max-width: 420px; width: 100%;">
+            <a href="assets/gallery/Screenshot 2026-08-29 at 11.55.33 AM.png" target="_blank" rel="noopener">
+              <img src="assets/gallery/Screenshot 2026-08-29 at 11.55.33 AM.png" alt="Hands-on session at HTA for Health Professionals Workshop">
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Decision-Making Workshop for Programme Managers (Oct 2021 – Mar 2022) -->
+      <section class="gallery-block">
+        <h2>Workshop on &quot;HTA for Effective Decision-Making: Equipping Kerala's Programme Managers&quot;</h2>
+        <div class="photo-center-single">
+          <div class="photo-card" id="photo-workshop-decision-making-1" style="max-width: 420px; width: 100%;">
+            <a href="assets/gallery/unnamed-2.jpg" target="_blank" rel="noopener">
+              <img src="assets/gallery/unnamed-2.jpg" alt="Hands-on session at HTA for Effective Decision-Making Workshop">
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Value and Use of HTA Workshop (27-28 November 2019) -->
+      <section class="gallery-block">
+        <h2>Workshop on Value and Use of HTA In Health Policy-Making for Kerala</h2>
         <div class="photo-center-single">
           <div class="photo-card" id="photo-workshop-policy-making" style="max-width: 420px; width: 100%;">
             <a href="assets/gallery/unnamed.png" target="_blank" rel="noopener">
@@ -265,31 +300,21 @@
         </div>
       </section>
 
-      <!-- 12: Decision-Making Workshop for Programme Managers -->
+      <!-- Critical Appraisal & Systematic Review Workshop (25-27 July 2018) -->
       <section class="gallery-block">
-        <h2>12: Workshop on &quot;HTA for Effective Decision-Making: Equipping Kerala's Programme Managers&quot;</h2>
+        <h2>Workshop on Critical Appraisal of Literature, Systematic Review and Meta-Analysis</h2>
         <div class="photo-center-single">
-          <div class="photo-card" id="photo-workshop-decision-making-1" style="max-width: 420px; width: 100%;">
-            <a href="assets/gallery/unnamed-2.jpg" target="_blank" rel="noopener">
-              <img src="assets/gallery/unnamed-2.jpg" alt="Hands-on session at HTA for Effective Decision-Making Workshop">
+          <div class="photo-card" id="photo-workshop-critical-appraisal" style="max-width: 420px; width: 100%;">
+            <a href="assets/gallery/unnamed-2.png" target="_blank" rel="noopener">
+              <img src="assets/gallery/unnamed-2.png" alt="Session at Critical Appraisal and Systematic Review Workshop">
             </a>
           </div>
         </div>
       </section>
-      <!-- 13: Decision-Making Workshop for Program Managers -->
+
+      <!-- HTA Workshop Participants: R for HTA -->
       <section class="gallery-block">
-        <h2>13: Workshop on &quot;Health Technology Assessment for Health Professionals&quot; on 24,25 March 2022 at AMCHSS Seminar Hall, SCTIMST</h2>
-        <div class="photo-center-single">
-          <div class="photo-card" id="photo-workshop-decision-making-1" style="max-width: 420px; width: 100%;">
-            <a href="assets/gallery/Screenshot 2026-08-29 at 11.55.33 AM.png" target="_blank" rel="noopener">
-              <img src="assets/gallery/Screenshot 2026-08-29 at 11.55.33 AM.png" alt="Hands-on session at HTA for Effective Decision-Making Workshop">
-            </a>
-          </div>
-        </div>
-      </section>
-      <!-- 14: HTA Workshop Participants: R for HTA -->
-      <section class="gallery-block">
-        <h2>14: HTA Workshop Participants: R for HTA</h2>
+        <h2>HTA Workshop Participants: R for HTA</h2>
         <div class="photo-center-single">
           <div class="photo-card" id="photo-workshop-participants-r" style="max-width: 420px; width: 100%;">
             <a href="assets/gallery/Workshop%20participants.jpg" target="_blank" rel="noopener">
@@ -298,6 +323,7 @@
           </div>
         </div>
       </section>
+      </div>
     </div>
   </main>
 
